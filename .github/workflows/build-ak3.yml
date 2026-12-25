@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - ak3-actions
+      - ak3-patches-btf
   workflow_dispatch:
 
 permissions:
